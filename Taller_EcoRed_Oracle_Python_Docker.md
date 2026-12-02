@@ -291,6 +291,8 @@ Abre http://localhost:5000, utiliza el acceso simulado y registra:
 Pulsa **Guardar empresa**.
 
 <img width="867" height="735" alt="image" src="https://github.com/user-attachments/assets/463c7cf3-9396-4aa5-8d56-b9179fc24fae" />
+<img width="799" height="196" alt="image" src="https://github.com/user-attachments/assets/2c2c7e2a-4e46-4e61-8bd2-baeb6a1dd09a" />
+
 
 
 ### Paso 4.4. Registrar un material
@@ -306,6 +308,9 @@ En Materiales registra:
 | Ubicación | Bodega principal |
 
 Pulsa **Guardar publicación**.
+
+<img width="857" height="559" alt="image" src="https://github.com/user-attachments/assets/705b1226-7e76-4150-9047-f78632cb12cc" />
+
 
 ### Paso 4.5. Verificar la información en Oracle
 
@@ -323,6 +328,10 @@ SELECT e.nombre, m.tipo_material, m.cantidad, m.unidad
 FROM empresas e
 JOIN materiales m ON e.id_empresa = m.id_empresa;
 ```
+
+<img width="846" height="705" alt="image" src="https://github.com/user-attachments/assets/ea54d0c9-2a81-4260-a773-29f116dddb5a" />
+
+
 
 Detén el backend con `Ctrl+C`.
 
@@ -345,6 +354,8 @@ CMD ["python", "app.py"]
 
 `FROM` selecciona Python, `WORKDIR` establece la carpeta de trabajo, `COPY` copia archivos, `RUN` instala dependencias, `EXPOSE` documenta el puerto y `CMD` inicia el backend.
 
+<img width="702" height="293" alt="image" src="https://github.com/user-attachments/assets/e3ce3784-5591-46b9-abaf-7a9679c28a8b" />
+
 ### Paso 5.2. Construir la imagen
 
 Abre Docker Desktop y ejecuta en la terminal:
@@ -353,6 +364,7 @@ Abre Docker Desktop y ejecuta en la terminal:
 docker build -t ecored-oracle:v1 .
 docker images
 ```
+<img width="907" height="513" alt="image" src="https://github.com/user-attachments/assets/ee75f408-a803-464d-9696-4a6f80181345" />
 
 En **Images** comprueba que aparezca `ecored-oracle:v1`.
 
@@ -363,6 +375,8 @@ docker run -d --name ecored-container -p 127.0.0.1:8080:5000 --env-file .env eco
 ```
 
 `-p` conecta el puerto 8080 local con el 5000 del contenedor. `--env-file` proporciona las variables de conexión sin incorporarlas a la imagen. En Docker Desktop selecciona **Containers** y comprueba el estado del contenedor.
+<img width="810" height="554" alt="image" src="https://github.com/user-attachments/assets/36870e47-44b5-4db3-acab-442edc5b8bea" />
+
 
 ### Paso 5.4. Probar la aplicación
 
