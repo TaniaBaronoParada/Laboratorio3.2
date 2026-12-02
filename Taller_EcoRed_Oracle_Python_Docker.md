@@ -225,7 +225,7 @@ En la instancia de OCI, selecciona **Database connection**. En **TLS authenticat
 
 <img width="883" height="578" alt="image" src="https://github.com/user-attachments/assets/984d6e2d-37bd-4368-92de-7bef56f2424d" />
 <img width="746" height="586" alt="image" src="https://github.com/user-attachments/assets/3ecd9cb3-9f8a-4945-852d-881551f94e66" />
-<img width="830" height="317" alt="image" src="https://github.com/user-attachments/assets/78957acd-69cf-411e-a2c0-b171666ad25c" />
+
 
 
 ### Paso 3.2. Crear el archivo de variables de entorno
@@ -241,7 +241,7 @@ DB_USER=ECORED
 DB_PASSWORD=REEMPLAZAR
 DB_DSN=REEMPLAZAR_CON_CADENA_TLS
 ```
-
+<img width="830" height="317" alt="image" src="https://github.com/user-attachments/assets/78957acd-69cf-411e-a2c0-b171666ad25c" />
 Pega el descriptor TLS completo en una sola línea y sin comillas externas. Usa la contraseña del usuario ECORED, no la de ADMIN. No publiques `.env` ni lo muestres en el video.
 
 ## Fase 4. Ejecutar y probar desde VS Code
