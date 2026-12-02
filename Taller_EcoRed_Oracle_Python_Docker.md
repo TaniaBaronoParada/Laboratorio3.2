@@ -275,6 +275,10 @@ Si falla, verifica la IP autorizada, el estado Available, la cadena TLS y las cr
 
 ### Paso 4.3. Registrar una empresa
 
+Ingresa con un usuario ficticio:
+<img width="679" height="689" alt="image" src="https://github.com/user-attachments/assets/f54c0fff-ce0b-4cae-b415-69dd92922b3a" />
+
+
 Abre http://localhost:5000, utiliza el acceso simulado y registra:
 
 | Campo | Valor |
@@ -285,6 +289,9 @@ Abre http://localhost:5000, utiliza el acceso simulado y registra:
 | Sector | Reciclaje |
 
 Pulsa **Guardar empresa**.
+
+<img width="867" height="735" alt="image" src="https://github.com/user-attachments/assets/463c7cf3-9396-4aa5-8d56-b9179fc24fae" />
+
 
 ### Paso 4.4. Registrar un material
 
