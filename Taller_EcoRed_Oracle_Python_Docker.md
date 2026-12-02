@@ -51,9 +51,7 @@ Frontend base: [EcoRed estática](https://github.com/adanbeltran/ecored-estatica
 <img width="712" height="276" alt="image" src="https://github.com/user-attachments/assets/886fbebc-0b2c-4faa-83ae-044151dd783d" />
 <img width="879" height="580" alt="image" src="https://github.com/user-attachments/assets/5fc02a64-906d-443f-a19c-adc0ff462119" />
 <img width="906" height="569" alt="image" src="https://github.com/user-attachments/assets/3a932a87-df38-41af-84f1-9477d46a90e2" />
-
-
-
+<img width="626" height="304" alt="image" src="https://github.com/user-attachments/assets/fbafa941-99ee-4b8f-893a-0de3b2429424" />
 
 Si Always Free no está disponible en la región principal de la cuenta, utiliza una instancia proporcionada por el docente. No contrates recursos de pago sin autorización.
 
