@@ -137,6 +137,7 @@ erDiagram
     }
 ```
 
+
 En la hoja SQL de ECORED, ejecuta el siguiente script con **Run Script**. Las tablas se crearán en su propio esquema.
 
 ```sql
@@ -159,6 +160,9 @@ CREATE TABLE materiales (
         REFERENCES empresas (id_empresa)
 );
 ```
+<img width="1003" height="516" alt="image" src="https://github.com/user-attachments/assets/299015eb-5120-46e0-9397-9bee94f8d926" />
+<img width="1160" height="728" alt="image" src="https://github.com/user-attachments/assets/43f223fc-091a-4ec9-b4fb-fd67c8792194" />
+
 
 Las claves primarias identifican los registros. La clave foránea garantiza que cada material pertenezca a una empresa existente. Oracle genera los identificadores automáticamente.
 
