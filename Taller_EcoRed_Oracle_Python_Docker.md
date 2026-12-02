@@ -75,6 +75,9 @@ Durante la creación, o posteriormente desde **Network / Edit** o **More actions
 
 En la instancia selecciona **Database Actions > SQL**. Ingresa como ADMIN. Ejecuta las siguientes sentencias con **Run Script** (reemplaza la contraseña de ejemplo por una propia, robusta, sin espacios, comillas, # ni $ para facilitar la configuración del taller):
 
+<img width="533" height="465" alt="image" src="https://github.com/user-attachments/assets/c4935a92-ff99-455d-869c-3ab8de6c2a8d" />
+
+
 ```sql
 CREATE USER ecored IDENTIFIED BY "REEMPLAZAR_CONTRASENA";
 GRANT CREATE SESSION, CREATE TABLE TO ecored;
