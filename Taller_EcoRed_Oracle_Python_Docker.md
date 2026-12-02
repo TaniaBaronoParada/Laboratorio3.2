@@ -63,6 +63,9 @@ Durante la creación, o posteriormente desde **Network / Edit** o **More actions
 2. Desactiva **Require mutual TLS (mTLS) authentication**, o habilita TLS sin wallet.
 4. Crea la instancia o guarda los cambios. Cuando el estado sea **Available**, verifica que el acceso por TLS esté habilitado y que la lista de acceso esté activa.
 
+<img width="673" height="246" alt="image" src="https://github.com/user-attachments/assets/f727147d-8130-4a23-bbc9-60b02e3ae504" />
+
+
 > 🎥 **Video de apoyo:** Creación Oracle Autonomous Database.
 >
 > [Ver video del procedimiento (5 minutos)](https://www.loom.com/share/aa692b26fb5541aa9f5384c66d478923)
