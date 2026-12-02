@@ -388,7 +388,7 @@ Abre http://localhost:8080. Ingresa con el acceso simulado, comprueba los regist
 docker stop ecored-container
 docker start ecored-container
 ```
-
+SE COMPROBO LA PERSISTENCIA DE LOS DATOS
 Vuelve a abrir http://localhost:8080 y comprueba que los registros continúan disponibles.
 
 ## Reto y entregable
