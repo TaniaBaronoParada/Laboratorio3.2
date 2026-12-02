@@ -35,7 +35,7 @@ Frontend base: [EcoRed estática](https://github.com/adanbeltran/ecored-estatica
 2. Selecciona **Create Autonomous Database** y el compartimento de trabajo.
 <img width="572" height="509" alt="image" src="https://github.com/user-attachments/assets/23157315-83b0-4e67-a0b5-b094f73a4b1b" />
 
-4. Configura:
+3. Configura:
 
 | Parámetro | Valor |
 |---|---|
@@ -46,6 +46,8 @@ Frontend base: [EcoRed estática](https://github.com/adanbeltran/ecored-estatica
 | Always Free | Activar si está disponible |
 | Administrator | ADMIN |
 | Password | Contraseña propia |
+<img width="712" height="276" alt="image" src="https://github.com/user-attachments/assets/886fbebc-0b2c-4faa-83ae-044151dd783d" />
+
 
 Si Always Free no está disponible en la región principal de la cuenta, utiliza una instancia proporcionada por el docente. No contrates recursos de pago sin autorización.
 
