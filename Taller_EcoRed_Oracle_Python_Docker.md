@@ -179,6 +179,7 @@ Al principio estarán vacías. Comprueba también que pertenecen al usuario cone
 SELECT table_name FROM user_tables
 WHERE table_name IN ('EMPRESAS', 'MATERIALES');
 ```
+<img width="1340" height="695" alt="image" src="https://github.com/user-attachments/assets/7e47fbc1-67d1-4acb-9b8f-533c633affc9" />
 
 > 🎥 **Video de apoyo:** Login con usuario ECORED y Creación de tablas.
 >
@@ -195,6 +196,8 @@ git clone https://github.com/adanbeltran/ecored-oracle.git
 cd ecored-oracle
 code .
 ```
+<img width="1135" height="303" alt="image" src="https://github.com/user-attachments/assets/9005e8ae-3a08-476d-8f2c-619045102012" />
+
 
 ### Paso 2.2. Identificar los archivos
 
@@ -210,6 +213,7 @@ ecored-oracle/
 ├── .gitignore
 └── .dockerignore
 ```
+<img width="343" height="338" alt="image" src="https://github.com/user-attachments/assets/9b99d49a-95b7-4080-b649-baadb14f5641" />
 
 `frontend/` contiene la interfaz; `app.py` contiene el backend; `requirements.txt` contiene las dependencias. No se requiere programar el frontend ni el backend.
 
@@ -218,6 +222,11 @@ ecored-oracle/
 ### Paso 3.1. Obtener la cadena de conexión
 
 En la instancia de OCI, selecciona **Database connection**. En **TLS authentication**, selecciona **TLS** (no Mutual TLS). Copia la cadena completa del servicio `ecored_low` (o el servicio LOW mostrado por OCI), sin el nombre del alias ni el signo igual que lo separa del descriptor. Debe ser el descriptor que empieza por `(description=`. No necesitas descargar un wallet.
+
+<img width="883" height="578" alt="image" src="https://github.com/user-attachments/assets/984d6e2d-37bd-4368-92de-7bef56f2424d" />
+<img width="746" height="586" alt="image" src="https://github.com/user-attachments/assets/3ecd9cb3-9f8a-4945-852d-881551f94e66" />
+<img width="830" height="317" alt="image" src="https://github.com/user-attachments/assets/78957acd-69cf-411e-a2c0-b171666ad25c" />
+
 
 ### Paso 3.2. Crear el archivo de variables de entorno
 
