@@ -91,6 +91,9 @@ ADMIN se utiliza solamente para preparar el usuario y sus permisos. ECORED será
 
 Sin cerrar la sesión de ADMIN, abre **Administration > Database Users** en Database Actions. Localiza ECORED, edita el usuario, activa **Web Access** y guarda. Verifica que aparezca **REST Enabled** y copia la URL de acceso que aparece en la tarjeta del usuario.
 
+<img width="832" height="793" alt="image" src="https://github.com/user-attachments/assets/af9c3e5f-3f2f-4b1b-b73d-b7cf87d308af" />
+
+
 > 🎥 **Video de apoyo:** Creación Usuario Ecored y activar acceso web.
 >
 > [Ver video del procedimiento (5 minutos)](https://www.loom.com/share/c318aa37f94a4083a7c1ba9152fd332a)
@@ -98,7 +101,11 @@ Sin cerrar la sesión de ADMIN, abre **Administration > Database Users** en Data
 
 ### Paso 1.5. Conectarse como ECORED
 
-Cierra la sesión de ADMIN. Abre la URL copiada e ingresa con el usuario ECORED y su contraseña. Selecciona **SQL** y ejecuta:
+Cierra la sesión de ADMIN. Abre la URL copiada e ingresa con el usuario ECORED y su contraseña.
+<img width="820" height="630" alt="image" src="https://github.com/user-attachments/assets/28fab32a-716f-4c00-bdfe-2775a21aef6d" />
+
+
+Selecciona **SQL** y ejecuta:
 
 ```sql
 SELECT USER FROM DUAL;
